@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F2985D-F482-44AA-B0A8-3D4B6EE98761}|OnlineRetail_ETL.dtproj|C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\Load to SalesFactTable.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{E6F2985D-F482-44AA-B0A8-3D4B6EE98761}|OnlineRetail_ETL.dtproj|solutionrelative:Load to SalesFactTable.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F2985D-F482-44AA-B0A8-3D4B6EE98761}|OnlineRetail_ETL.dtproj|C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\Load To Dimension Table.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{E6F2985D-F482-44AA-B0A8-3D4B6EE98761}|OnlineRetail_ETL.dtproj|solutionrelative:Load To Dimension Table.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F2985D-F482-44AA-B0A8-3D4B6EE98761}|OnlineRetail_ETL.dtproj|C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\DataTrasformation.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{E6F2985D-F482-44AA-B0A8-3D4B6EE98761}|OnlineRetail_ETL.dtproj|solutionrelative:DataTrasformation.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F2985D-F482-44AA-B0A8-3D4B6EE98761}|OnlineRetail_ETL.dtproj|C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\ExtractionData.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{E6F2985D-F482-44AA-B0A8-3D4B6EE98761}|OnlineRetail_ETL.dtproj|solutionrelative:ExtractionData.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Load to SalesFactTable.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\Load to SalesFactTable.dtsx",
+              "RelativeDocumentMoniker": "Load to SalesFactTable.dtsx",
+              "ToolTip": "C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\Load to SalesFactTable.dtsx [Design]",
+              "RelativeToolTip": "Load to SalesFactTable.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-07-27T03:04:33.348Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Load To Dimension Table.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\Load To Dimension Table.dtsx",
+              "RelativeDocumentMoniker": "Load To Dimension Table.dtsx",
+              "ToolTip": "C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\Load To Dimension Table.dtsx [Design]",
+              "RelativeToolTip": "Load To Dimension Table.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-07-26T23:39:22.264Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataTrasformation.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\DataTrasformation.dtsx",
+              "RelativeDocumentMoniker": "DataTrasformation.dtsx",
+              "ToolTip": "C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\DataTrasformation.dtsx [Design]",
+              "RelativeToolTip": "DataTrasformation.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-07-26T23:08:19.136Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExtractionData.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\ExtractionData.dtsx",
+              "RelativeDocumentMoniker": "ExtractionData.dtsx",
+              "ToolTip": "C:\\Users\\Khan\\Desktop\\surya visualization project\\OnlineRetail_ETL\\ExtractionData.dtsx [Design]",
+              "RelativeToolTip": "ExtractionData.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-07-26T21:48:41.734Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

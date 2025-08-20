@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F98A889-86B4-41BD-A22B-79623E878C76}|OnlineRetailReports.rptproj|C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\MonthlySalesTrend.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{6F98A889-86B4-41BD-A22B-79623E878C76}|OnlineRetailReports.rptproj|solutionrelative:MonthlySalesTrend.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F98A889-86B4-41BD-A22B-79623E878C76}|OnlineRetailReports.rptproj|C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\RevenueByCountry.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{6F98A889-86B4-41BD-A22B-79623E878C76}|OnlineRetailReports.rptproj|solutionrelative:RevenueByCountry.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F98A889-86B4-41BD-A22B-79623E878C76}|OnlineRetailReports.rptproj|C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\TopProductsByRevenue.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{6F98A889-86B4-41BD-A22B-79623E878C76}|OnlineRetailReports.rptproj|solutionrelative:TopProductsByRevenue.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F98A889-86B4-41BD-A22B-79623E878C76}|OnlineRetailReports.rptproj|C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\CustomerSpending.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{6F98A889-86B4-41BD-A22B-79623E878C76}|OnlineRetailReports.rptproj|solutionrelative:CustomerSpending.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RevenueByCountry.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\RevenueByCountry.rdl",
+              "RelativeDocumentMoniker": "RevenueByCountry.rdl",
+              "ToolTip": "C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\RevenueByCountry.rdl [Design]",
+              "RelativeToolTip": "RevenueByCountry.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-28T14:24:14.769Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TopProductsByRevenue.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\TopProductsByRevenue.rdl",
+              "RelativeDocumentMoniker": "TopProductsByRevenue.rdl",
+              "ToolTip": "C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\TopProductsByRevenue.rdl [Design]",
+              "RelativeToolTip": "TopProductsByRevenue.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-28T13:39:17.999Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MonthlySalesTrend.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\MonthlySalesTrend.rdl",
+              "RelativeDocumentMoniker": "MonthlySalesTrend.rdl",
+              "ToolTip": "C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\MonthlySalesTrend.rdl [Design]",
+              "RelativeToolTip": "MonthlySalesTrend.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-28T14:41:56.49Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerSpending.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\CustomerSpending.rdl",
+              "RelativeDocumentMoniker": "CustomerSpending.rdl",
+              "ToolTip": "C:\\Users\\Khan\\Desktop\\surya visualization project\\SSRS\\OnlineRetailReports\\CustomerSpending.rdl [Design]",
+              "RelativeToolTip": "CustomerSpending.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-28T14:01:44.259Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+!ISNULL(CustomerID)
+&& !ISNULL(StockCode) && LEN(StockCode) > 0
+&& !ISNULL(Description) && LEN(Description) > 0
+&& !ISNULL(InvoiceNo) && LEN(InvoiceNo) > 0
+&& !ISNULL(Country) && LEN(Country) > 0
+&& Quantity >= 0
+&& FINDSTRING(UPPER(Description), "POSTAGE", 1) == 0
+&& FINDSTRING(UPPER(Description), "MANUAL", 1) == 0
+&& FINDSTRING(UPPER(Description), "CARRIAGE", 1) == 0
+&& FINDSTRING(UPPER(Description), "DISCOUNT", 1) == 0
+&& FINDSTRING(UPPER(Description), "BANK CHARGES", 1) == 0

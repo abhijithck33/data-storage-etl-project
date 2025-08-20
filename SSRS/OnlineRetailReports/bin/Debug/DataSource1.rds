@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RptDataSource xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="DataSource1">
+  <ConnectionProperties>
+    <Extension>SQL</Extension>
+    <ConnectString>Data Source=KHAN;Initial Catalog=OnlineRetailDW</ConnectString>
+  </ConnectionProperties>
+  <DataSourceID>8438ce0c-79c9-436b-b3e1-99e292b18e99</DataSourceID>
+</RptDataSource>
