@@ -1,0 +1,44 @@
+# ============================
+# Visual Studio / SSIS Projects
+# ============================
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Visual Studio cache
+.vs/
+
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# SQL Server Integration Services (SSIS)
+*.ispac
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+*.cache
+
+# Office files (optional — keep only if you don’t want to push reports)
+*.docx
+*.xlsx
+*.csv
+
+# Tableau backup files
+*.twbx
+
+# System files
+Thumbs.db
+.DS_Store
